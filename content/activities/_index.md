@@ -13,6 +13,7 @@ sidebar:
 ## 🚀 歷年活動與回顧
 
 {{< cards >}}
+  {{< card title="116年度母系募款邀請" icon="heart" link="2027-fundraising/" >}}
   {{< card title="NVR 2026 新車發表會" icon="sparkles" link="2026-nvr-launch/" >}}
   {{< card title="大學部系友講座" icon="sparkles" link="2026-alumni-lectures/" >}}
   {{< card title="[草案] 回娘家與師門機制" icon="user-group" link="homecoming-scheme/" >}}
